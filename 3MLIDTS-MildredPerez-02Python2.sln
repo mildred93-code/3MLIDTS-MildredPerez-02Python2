@@ -1,0 +1,23 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "3MLIDTS-MildredPerez-02Python2", "3MLIDTS-MildredPerez-02Python2\3MLIDTS-MildredPerez-02Python2.pyproj", "{C2ECDD99-61FE-4651-8A9B-E3473614BA5D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C2ECDD99-61FE-4651-8A9B-E3473614BA5D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C2ECDD99-61FE-4651-8A9B-E3473614BA5D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E0F1602D-D3C3-40C5-8451-3CC5D63850CC}
+	EndGlobalSection
+EndGlobal
